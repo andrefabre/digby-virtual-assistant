@@ -1,8 +1,11 @@
 ---
-status: accepted
+status: superseded by ADR-0012
 date: 2026-12-06
 supersedes: ADR-0007, ADR-0008
+superseded: 2026-12-06
 ---
+
+Superseded by [ADR 0012](./0012-pillars-stay-until-mid-2027-demand-data.md).
 
 # Business, Career and Financial carry Floors per Week type from 2027
 

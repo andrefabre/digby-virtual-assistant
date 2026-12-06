@@ -105,8 +105,9 @@ categories:
       - date: "2026-12-31"
         note: >
           Binary traction check — analytics collecting for all doors,
-          yes/no. No per-Pillar kill/adjust/scale until the Jan 2027
-          review.
+          yes/no. Jan 2027 only confirms the Demand Engine is collecting.
+          No per-Pillar kill/adjust/scale before mid 2027 at the earliest
+          (ADR 0012).
     goal_kinds:
       - Door signal
       - Review Gate decisions (kill / adjust / scale)
@@ -296,7 +297,7 @@ instrumentation broken (Umami free tier gone), not an absence of
 demand; no per-Pillar signal call was possible. ~Nov 1 is a process
 check only — is analytics working again, yes/no. Dec 31 is a binary
 traction check — analytics collecting for all doors, yes/no. No
-per-Pillar kill/adjust/scale decision until the Jan 2027 review.
+per-Pillar kill/adjust/scale decision before mid 2027 at the earliest (ADR 0012).
 
 **Goal-kinds:** Door signal, Review Gate decisions (kill / adjust /
 scale), service-to-product pivots.
