@@ -15,6 +15,14 @@ categories:
       - Supreme Court admission — Restricted certificate (~mid 2031)
       - Supervised Legal Practice (mid 2031 – mid 2033)
       - Unrestricted Practising Certificate (~mid 2033)
+    floor:
+      by_week_type:
+        Teaching: "40h/week degree study (lectures and workshops count inside it)"
+        Independent Study: "40h/week degree study"
+        Assessment Revision: "40h/week degree study"
+        Final Assessment: "~100h redistributable across the two exam weeks (annual leave usually taken)"
+        Break: "0h degree; 5h/week certification study"
+      note: "Set in issue #30; keyed to Week type (issue #43)."
     goal_kinds:
       - Study-hour Floors
       - GPA / unit completions
@@ -38,7 +46,7 @@ categories:
       - "Networking (parked, one file, no allocation)"
       - "Portfolio site — career half: experience, projects, LinkedIn link (~2h of tweaks remaining, ad hoc, no allocation)"
     floor:
-      commitment: none
+      commitment: 2h/week, every Week type
       note: >
         JSO applications are ad hoc, not scheduled — materials are
         pre-prepared per the PLAN's JSO Application Operating Model;
@@ -75,12 +83,17 @@ categories:
       - Cyber Services (Pillar 4)
       - "Portfolio site — business half: exegete.com.au service pages (see Career, issue #32)"
     floor:
-      commitment: none
+      by_week_type:
+        Break: 20h/week
+        Teaching: 2h/week
+        Independent Study: 2h/week
+        Assessment Revision: 2h/week
+        Final Assessment: 2h/week
       note: >
-        No Floor through end of 2026 — reviewed Jan 2027, once ~6 weeks
-        of Break exist before Sem 1 2027. One placeholder line kept in
-        the Weekly Execution Plan (not per-Pillar) for optional ad-hoc
-        momentum, unprotected.
+        From 2027 (issue #43); same 2h in all four in-semester Week
+        types, no cut in exam weeks. No Floor through end of 2026. One
+        placeholder line kept in the Weekly Execution Plan (not
+        per-Pillar) for optional ad-hoc momentum, unprotected.
     review_gates:
       - date: "2026-07-25"
         note: >
@@ -124,10 +137,10 @@ categories:
         bachelor_of_it: "$0 upfront (HECS-HELP)"
         law_degree: "Not tracked — institution undecided; revisit ~2028"
     floor:
-      commitment: none
+      commitment: 1h per fortnight, every fortnight (budget review and update), every Week type
       note: >
-        ~15-20 min/week already happens informally (budget review and
-        update). Not protected — doesn't need to be.
+        From 2027 (issue #43). Previously none: ~15-20 min/week happened
+        informally.
     goal_kinds:
       - Annual income growth
       - Debt paydown milestones
@@ -165,7 +178,7 @@ categories:
         - "142kg → 122kg by end of 2026 (20kg loss, no interim milestone)"
         - Complete a 15km race, New Year's Day
     floor:
-      commitment: 1h/day exercise (7h/week)
+      commitment: 1h/day exercise (7h/week), every Week type
       non_negotiable: true
     goal_kinds:
       - Weight / health-metric milestones
@@ -213,6 +226,11 @@ held.
 (~mid 2031) → Supervised Legal Practice (mid 2031 – mid 2033) →
 Unrestricted Practising Certificate (~mid 2033).
 
+**Floor (by Week type, #30, #43):** 40h/week degree study in Teaching,
+Independent Study and Assessment Revision weeks (lectures and workshops
+count inside it); ~100h redistributable across the two Final Assessment
+weeks; 0h degree in Break, where certification study gets 5h/week.
+
 **Goal-kinds:** study-hour Floors, GPA/unit completions, admission
 milestones.
 
@@ -231,7 +249,7 @@ practitioner in Legal Tech (2033). Also: networking (parked, one file),
 and the portfolio site's career half — experience, projects, LinkedIn
 link — ~2h of tweaks from done, picked up ad hoc.
 
-**Floor:** none. JSO applications are ad hoc — materials are
+**Floor:** 2h/week, every Week type (from 2027, #43). JSO applications are ad hoc — materials are
 pre-prepared per the PLAN's JSO Application Operating Model, Digby
 tracks nothing while waiting, and a new task is created when the role
 re-advertises.
@@ -266,8 +284,9 @@ sales to date; Legal AI (Pillar 2); DLV (Pillar 3); Cyber Services
 (Pillar 4). Also the portfolio site's business half — exegete.com.au
 service pages (see Career, #32).
 
-**Floor:** none through end of 2026 — revisit Jan 2027, once ~6 weeks
-of Break exist before Sem 1 2027. One placeholder line kept in the
+**Floor (from 2027, #43):** 20h/week in a Break week; 2h/week in each of
+the four in-semester Week types (no cut in exam weeks). None through end
+of 2026. One placeholder line kept in the
 Weekly Execution Plan (not per-Pillar) for optional ad-hoc momentum,
 unprotected.
 
@@ -302,8 +321,9 @@ solved, not a live blocker. Bachelor of IT fees are $0 upfront
 (HECS-HELP); law degree fees are untracked, institution undecided,
 revisit ~2028.
 
-**Floor:** none. ~15-20 min/week already happens informally (budget
-review and update) — not protected, doesn't need to be.
+**Floor (from 2027, #43):** 1h per fortnight, every fortnight, for the
+budget review and update. Previously none (~15-20 min/week happened
+informally).
 
 **Goal-kinds:** annual income growth, debt paydown milestones,
 savings/emergency-fund build.
