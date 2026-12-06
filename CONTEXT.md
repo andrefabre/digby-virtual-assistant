@@ -30,11 +30,15 @@ _Avoid_: Domain, life area, area, pillar
 
 **Phase**:
 A stage of building, delivering or releasing something — a package of work in a product build. Established and widespread: `01-drmo-business/`, `02-dlv-business/`, `11-legal-agentic-business/`, and every one of the 21 uses in the Q1 2026 weekly plans. Resolved 2026-09-11 ([issue #35](https://github.com/andrefabre/digby-virtual-assistant/issues/35)) in favour of this sense over a competing one, on the grounds that it matches standard project-management usage.
-_Avoid_: **A date-bounded study operating period** (pre-semester, semester in session, exam period, post-semester break) — this was wrongly called Phase in the three `13-strategic-plans/2026-Q3-Q4/` documents from July 2026. That concept still needs its own name — ⚠️ **unresolved, see [issue #42](https://github.com/andrefabre/digby-virtual-assistant/issues/42)** — do not call it Phase, Stage (too easily confused with this entry), or anything else until it lands.
+_Avoid_: using it for a date-bounded study period (pre-semester, semester in session, exam period) — wrongly done in the three `13-strategic-plans/2026-Q3-Q4/` documents from July 2026. That concept is **Week type** and needs no other name (resolved 2026-12-06, [issue #42](https://github.com/andrefabre/digby-virtual-assistant/issues/42)).
+
+**Week type**:
+Which kind of week a given Monday-Sunday week is, taken straight from the university academic calendar: **Teaching**, **Independent Study**, **Assessment Revision**, **Final Assessment** or **Break**. Floors and hour allocations are keyed to it. The dates live in one file, [docs/academic-calendar.md](./docs/academic-calendar.md), which the Education Floor and every unit SPEC/PLAN/TASKS point to rather than restating. There is no larger named period above it: "in semester" simply means Teaching, Independent Study, Assessment Revision or Final Assessment; Break covers every other week, including Jan 1 to the start of Semester 1 and the end of Semester 2 to Dec 31.
+_Avoid_: Phase, Mode, Stage, Season, Block, Study Period
 
 **Break**:
 The interval between the end of one semester's exams and the start of the next. Roughly fourteen weeks at end of year and six mid-year — about twenty weeks annually. The only period in which certification study carries a Floor.
-_Avoid_: Holidays, semester break, downtime
+_Avoid_: Holidays, downtime. (The university's own label is "Semester Break"; in Digby the Week type is just **Break**.)
 
 **Q1/Q2 Plan**, **Q3/Q4 Plan**:
 The Cascade's mid-layer, sitting between the yearly layer and the Weekly Execution Plan: a six-month plan, one per calendar half (Jan-Jun, Jul-Dec), each containing exactly one semester. Not an actual quarter — the name is kept from existing usage (`13-strategic-plans/2026-Q3-Q4/`) despite spanning two. Supersedes the quarterly mid-layer from [issue #3](https://github.com/andrefabre/digby-virtual-assistant/issues/3) in part; decided [issue #36](https://github.com/andrefabre/digby-virtual-assistant/issues/36), ADR 0009.
