@@ -1,7 +1,10 @@
 ---
-status: accepted
+status: superseded by ADR-0011
 date: 2026-09-11
+superseded: 2026-12-06
 ---
+
+Superseded by [ADR 0011](./0011-floors-per-week-type-business-career-financial.md).
 
 # Business carries no Floor through 2026; the Sep 14 gate's stated shape was already overtaken by events
 

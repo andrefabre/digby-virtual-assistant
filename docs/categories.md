@@ -42,7 +42,7 @@ categories:
     contents:
       - Court Security & Custody Officer, G4S (current)
       - Judicial Support Officer, WA Department of Justice (target)
-      - Specialist practitioner in Legal Tech (2033)
+      - Specialist practitioner in Legal Tech (2033) — technology governance, compliance and contracting, employed inside a law firm (ADR 0010)
       - "Networking (parked, one file, no allocation)"
       - "Portfolio site — career half: experience, projects, LinkedIn link (~2h of tweaks remaining, ad hoc, no allocation)"
     floor:
@@ -245,7 +245,8 @@ practitioner in a Legal Tech role.
 
 **Contents:** Court Security & Custody Officer, G4S (current) → Judicial
 Support Officer, WA Department of Justice (target) → specialist
-practitioner in Legal Tech (2033). Also: networking (parked, one file),
+practitioner in Legal Tech (2033) — technology governance, compliance and
+contracting, employed inside a law firm (ADR 0010). Also: networking (parked, one file),
 and the portfolio site's career half — experience, projects, LinkedIn
 link — ~2h of tweaks from done, picked up ad hoc.
 
