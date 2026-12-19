@@ -48,6 +48,10 @@ _Avoid_: Quarterly plan, Sprint (dropped from the Cascade entirely — see below
 A two-week block of committed work inside a Phase — delivery/build work, not the planning Cascade. Dropped from the Cascade's mid-layer (issue #36): weeks roll straight up to the Q1/Q2 or Q3/Q4 Plan, no layer between them.
 _Avoid_: Iteration, cycle; do not use for anything in the Cascade
 
+**Routine**:
+A fixed, repeating pattern that draws its hours from a Category's Floor and builds a habit — for example an exercise routine (Mon, Wed, Fri 5:30am gym; Tue, Thu 5:30am boxercise) or a sleep routine (asleep by 9:30pm, up at 4:30am). Each records its name, Category, schedule, hours drawn from the Floor, the habit it builds, and when it was last reviewed. Set per six-month plan, adjusted at the monthly review, and the source for recurring task lines. A sleep routine sits under Health & Fitness.
+_Avoid_: System (reserved for Digby's own parts: the planning system, the education system), habit, schedule
+
 **Weekly Execution Plan**:
 The markdown artifact holding one week's commitments, hour allocations and outcomes. The Cascade's lowest planning layer, and the document the daily loop reads and writes.
 _Avoid_: Weekly plan, WEP, schedule
