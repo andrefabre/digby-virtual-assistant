@@ -20,9 +20,9 @@ categories:
         Teaching: "40h/week degree study (lectures and workshops count inside it)"
         Independent Study: "40h/week degree study"
         Assessment Revision: "40h/week degree study"
-        Final Assessment: "~100h redistributable across the two exam weeks (annual leave usually taken)"
+        Final Assessment: "40h/week degree study (annual leave usually taken)"
         Break: "0h degree; 5h/week certification study"
-      note: "Set in issue #30; keyed to Week type (issue #43)."
+      note: "Set in issue #30; keyed to Week type (issue #43); Final Assessment set to 40h/week in the 2027 planning session (issue #64)."
     goal_kinds:
       - Study-hour Floors
       - GPA / unit completions
@@ -227,10 +227,10 @@ held.
 (~mid 2031) → Supervised Legal Practice (mid 2031 – mid 2033) →
 Unrestricted Practising Certificate (~mid 2033).
 
-**Floor (by Week type, #30, #43):** 40h/week degree study in Teaching,
-Independent Study and Assessment Revision weeks (lectures and workshops
-count inside it); ~100h redistributable across the two Final Assessment
-weeks; 0h degree in Break, where certification study gets 5h/week.
+**Floor (by Week type, #30, #43, #64):** 40h/week degree study in Teaching,
+Independent Study, Assessment Revision and Final Assessment weeks (lectures
+and workshops count inside it; annual leave usually taken in Final Assessment
+weeks); 0h degree in Break, where certification study gets 5h/week.
 
 **Goal-kinds:** study-hour Floors, GPA/unit completions, admission
 milestones.
