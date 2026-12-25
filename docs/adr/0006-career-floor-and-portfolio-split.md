@@ -1,7 +1,10 @@
 ---
-status: accepted
+status: superseded by ADR-0013
 date: 2026-09-11
+superseded: 2026-12-25
 ---
+
+Superseded by [ADR 0013](./0013-career-floor-2027-and-portfolio-split.md).
 
 # Career gets no weekly Floor; the portfolio site splits by function, not by folder
 

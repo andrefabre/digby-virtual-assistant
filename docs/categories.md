@@ -41,17 +41,18 @@ categories:
       certainty: fixed
     contents:
       - Court Security & Custody Officer, G4S (current)
-      - Judicial Support Officer, WA Department of Justice (target)
+      - Judicial Support Officer, WA Department of Justice (applied for when advertised)
       - Specialist practitioner in Legal Tech (2033) — technology governance, compliance and contracting, employed inside a law firm (ADR 0010)
-      - "Networking (parked, one file, no allocation)"
-      - "Portfolio site — career half: experience, projects, LinkedIn link (~2h of tweaks remaining, ad hoc, no allocation)"
+      - "Networking: two events in 2027, one each half (annual plan)"
+      - "Portfolio site — career half: experience, projects, LinkedIn link (2027 H1 key result, with the LinkedIn profile)"
     floor:
       commitment: 2h/week, every Week type
       note: >
-        JSO applications are ad hoc, not scheduled — materials are
-        pre-prepared per the PLAN's JSO Application Operating Model;
-        Digby tracks nothing while waiting and creates a new task when
-        the role re-advertises.
+        From 2027 (ADR 0013). Funds the Career key results: website and
+        LinkedIn, the job application engine, networking events. Job
+        applications are event-triggered and sit outside the Floor: Digby
+        creates a task when a wanted role is advertised and tracks
+        nothing while waiting.
     goal_kinds:
       - Role / title transitions
       - Supervised Legal Practice progress (2031–2033)
@@ -60,13 +61,13 @@ categories:
       same fact for identity-building progress, not income.
     open:
       - >
-        No long-range progression target beyond JSO — focus is the JSO
-        role only, to be re-evaluated early 2027.
+        No intermediate role target between now and the 2033 specialist
+        role (ADR 0013).
       - >
-        Casual-work contingency has no fixed trigger: gated on Sem 1
-        2027 unit selection, an employer conversation, and the
-        hours-needed-at-~$50/hr math. A manual decision, not one Digby
-        prompts or tracks toward.
+        Casual-work contingency has no fixed trigger: casual work only if
+        permanent part-time is not approved when a unit needs Andre on
+        campus. A manual decision, recorded as an assumption and risk in
+        the 2027 annual plan, not one Digby prompts or tracks toward.
 
   - name: Business
     for: >
@@ -245,16 +246,17 @@ venture is current.
 practitioner in a Legal Tech role.
 
 **Contents:** Court Security & Custody Officer, G4S (current) → Judicial
-Support Officer, WA Department of Justice (target) → specialist
-practitioner in Legal Tech (2033) — technology governance, compliance and
-contracting, employed inside a law firm (ADR 0010). Also: networking (parked, one file),
-and the portfolio site's career half — experience, projects, LinkedIn
-link — ~2h of tweaks from done, picked up ad hoc.
+Support Officer, WA Department of Justice (applied for when advertised) →
+specialist practitioner in Legal Tech (2033) — technology governance,
+compliance and contracting, employed inside a law firm (ADR 0010). Also:
+networking (two events in 2027, one each half), and the portfolio site's
+career half — experience, projects, LinkedIn link — a 2027 H1 key result.
 
-**Floor:** 2h/week, every Week type (from 2027, #43). JSO applications are ad hoc — materials are
-pre-prepared per the PLAN's JSO Application Operating Model, Digby
-tracks nothing while waiting, and a new task is created when the role
-re-advertises.
+**Floor:** 2h/week, every Week type (from 2027, ADR 0013). It funds the
+Career key results: website and LinkedIn, the job application engine,
+networking events. Job applications are event-triggered and sit outside
+the Floor — Digby creates a task when a wanted role is advertised and
+tracks nothing while waiting.
 
 **Goal-kinds:** role/title transitions, Supervised Legal Practice
 progress (2031–2033).
@@ -263,10 +265,12 @@ A role also serves Financial as an income stream; Career reads the same
 fact for identity-building progress, not income — the same employment
 fact, read through two Categories.
 
-**Open:** no long-range progression target beyond JSO — re-evaluate
-early 2027. Casual-work contingency has no fixed trigger: gated on Sem
-1 2027 unit selection, an employer conversation, and hours-needed at
-~$50/hr — a manual decision, not something Digby tracks toward.
+**Open:** no intermediate role target between now and the 2033
+specialist role (ADR 0013). Casual-work contingency has no fixed
+trigger: casual work only if permanent part-time is not approved when a
+unit needs Andre on campus — a manual decision, recorded as an
+assumption and risk in the 2027 annual plan, not something Digby tracks
+toward.
 
 **Note (Business boundary):** the portfolio site's business half —
 exegete.com.au services — sits under Business, not Career, tracked as
