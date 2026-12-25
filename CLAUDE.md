@@ -2,7 +2,7 @@
 
 A life-management assistant for a single user (Andre). It holds a planning cascade — long-range Pathway down to weekly commitments — and runs a daily accountability loop across five goal Categories.
 
-**This repo is currently in design, not build.** Decisions are being worked through a wayfinder map before implementation resumes. Do not start build work without checking the map first.
+**This repo holds the design; the working system lives in the Obsidian vault** (skills in its `.claude/skills/`, scripts in `digby-shared/scripts/`). Build work follows the build order in Spec #20 and the wayfinder map; check them before starting anything new.
 
 ## Read these before doing anything
 
@@ -33,13 +33,12 @@ Use `/grill-with-docs` for design sessions — grilling plus domain-modeling, so
 - **Labels:** [docs/agents/triage-labels.md](./docs/agents/triage-labels.md).
 - **Domain docs:** single-context layout, see [docs/agents/domain.md](./docs/agents/domain.md).
 - `gh` is installed but **not on PATH** — use `C:\Program Files\GitHub CLI\gh.exe`, or prepend that directory.
-- `pytest` is **not installed** in the active interpreter, so tests cannot currently be run.
 
-## Two traps in this codebase
+## One trap
 
-**The existing Python predates the current model.** `digby/core/plan_tasks.py` and `digby/agents/digby_agent.py` are built on a goals/milestones/tasks shape with Google Gemini, no Categories, and `datetime.now()` throughout. The design has since moved to five Categories, a Pathway cascade, Floors, and Claude-first orchestration. Expect to rework rather than extend, and check the map before building against it.
+**"Phase" means delivery work only.** The study-period sense is the **Week type** (ADR 0009, #42). Don't use "Phase" for a study period.
 
-**"Phase" is contested.** It means both a package of delivery work (used across the business folders) and a date-bounded study period (used only in the Q3-Q4 strategic plan). Do not use it unqualified until [issue #35](https://github.com/andrefabre/digby-virtual-assistant/issues/35) resolves.
+The July 2026 Gemini Python CLI was removed (#71); it is in git history at the tag `python-cli-2026-07`. Don't build on it.
 
 ## Never
 
